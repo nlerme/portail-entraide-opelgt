@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr" data-theme="light" data-font="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lecture des numéros de châssis, de moteur et de la plaque constructeur des Opel GT 1968–1973.">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, max-image-preview:none">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Numéros de série - Portail Entraide Opel GT</title>
+  <link rel="icon" href="/static/common/logo.png" type="image/png">
+  <link rel="stylesheet" href="/static/couples/styles.css?v=1.1.45">
+  <link rel="stylesheet" href="/static/common/responsive.css?v=1.1.45">
+  <link rel="stylesheet" href="/static/series/styles.css?v=1.1.45">
+  <link rel="stylesheet" href="/static/common/footer.css?v=1.1.45">
+</head>
+<body class="page-series">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <div id="appShell" class="shell">
+    <header class="panel app-header">
+      <a class="brand" href="https://www.entraideopelgt.fr/" target="_blank" rel="noopener noreferrer" aria-label="Site de l'Entraide Opel GT">
+        <img src="/static/common/logo.png" alt="Logo Entraide Opel GT">
+      </a>
+      <div class="header-copy">
+        <p class="eyebrow">Opel GT 1968-1973 : « Seul le vol procure plus de sensations ».</p>
+        <h1>Numéros de série</h1>
+        <p>Décryptez les inscriptions de votre Opel GT d’époque et recoupez les caractéristiques documentées de son châssis, de son moteur et de sa plaque constructeur.</p>
+      </div>
+      <div class="display-controls" aria-label="Réglages d'affichage">
+        <div class="control-row">
+          <span id="connectivityBadge" class="connectivity-badge checking" data-connectivity-status role="status" aria-live="polite"><span aria-hidden="true">●</span> Vérification Internet…</span>
+        </div>
+        <div class="control-row">
+          <span id="sessionRemaining" class="session-timer" role="status" aria-live="polite">Temps restant avant déconnexion : --:--</span>
+        </div>
+        <div class="control-row">
+          <button id="themeButton" type="button" class="icon-button" aria-pressed="false" aria-label="Basculer le mode clair ou sombre" title="Mode clair/sombre"><span id="themeIcon">☾</span><span id="themeLabel">Mode sombre</span></button>
+        </div>
+        <div class="control-row control-row-fonts">
+          <button id="fontDecrease" type="button" class="icon-button compact-control" title="Diminuer la taille du texte">A−</button>
+          <button id="fontIncrease" type="button" class="icon-button compact-control" title="Augmenter la taille du texte">A+</button>
+          <button id="logoutButton" type="button" class="secondary-button compact-control">Se déconnecter</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="portal-nav panel" aria-label="Services du portail">
+      <a href="/services">Retour à la liste des services</a>
+      <a href="/admin">Accès à la page d’administration</a>
+    </nav>
+
+    <main id="main">
+      <section class="panel serial-panel" aria-labelledby="formTitle">
+        <p class="step">Opel GT 1968–1973 · référentiel embarqué</p>
+        <h2 id="formTitle">Numéros de châssis, de moteur et plaque constructeur</h2>
+        <div class="serial-help">
+          <strong>Utilisation</strong>
+          <p>Renseignez au moins une des trois entrées ci-dessous. Recopiez les lettres et les chiffres, y compris les préfixes. Les espaces, tirets, points et astérisques de séparation sont acceptés.</p>
+          <p>Pour les <strong>couleurs d’origine</strong>, recopiez aussi les codes peinture et sellerie de la plaque : ils ne sont pas déductibles du châssis ou du moteur seul. Le résultat décrit les inscriptions fournies et ne constitue pas un certificat d’authenticité.</p>
+        </div>
+        <p class="privacy-note">Les numéros sont analysés dans ce navigateur. Ils ne sont ni transmis au serveur, ni conservés dans le stockage du navigateur.</p>
+        <p id="loadingStatus" role="status">Chargement du référentiel…</p>
+        <div id="message" class="message hidden" role="alert"></div>
+        <noscript><p class="message">Activez JavaScript pour analyser les inscriptions dans votre navigateur.</p></noscript>
+        <form id="serialForm" autocomplete="off">
+          <fieldset id="serialFields" disabled>
+            <legend>Inscriptions du véhicule</legend>
+            <div class="serial-grid">
+              <div class="serial-field">
+                <label for="chassisInput">Numéro de châssis</label>
+                <input id="chassisInput" type="text" maxlength="80" autocomplete="off" spellcheck="false" placeholder="Ex. : 94 1854379" aria-describedby="chassisHelp">
+                <p id="chassisHelp">Numéro complet frappé sur la caisse ou repris sur les documents. Préfixes GT classiques : 93, 94, 77, 79 ; format américain 1973 à treize caractères également pris en charge.</p>
+              </div>
+              <div class="serial-field">
+                <label for="engineInput">Numéro de moteur</label>
+                <input id="engineInput" type="text" maxlength="80" autocomplete="off" spellcheck="false" placeholder="Ex. : 19S-0348029" aria-describedby="engineHelp">
+                <p id="engineHelp">Recopiez le marquage frappé sur le bloc, avec son type : 11SR, 19S ou 19US. Un numéro de fonderie ou une suite de chiffres seule ne suffit pas.</p>
+              </div>
+              <div class="serial-field plate-field">
+                <label for="plateInput">Numéro et inscriptions de la plaque constructeur</label>
+                <textarea id="plateInput" rows="5" maxlength="1600" autocomplete="off" spellcheck="false" placeholder="Exemple fictif de transcription :&#10;TYP GT-A-L&#10;Fahrgestell-Nr. 94 1854379&#10;FARBE / COLOUR 235 751" aria-describedby="plateHelp"></textarea>
+                <p id="plateHelp">Recopiez les lignes avec leurs libellés, notamment le châssis et « FARBE / COLOUR » (peinture, puis sellerie) ou « POLSTER / TRIM ». Un code isolé tel que 451 peut désigner une peinture ou une sellerie : précisez son emplacement.</p>
+              </div>
+            </div>
+            <details class="serial-extra">
+              <summary>Préciser séparément les codes peinture et sellerie</summary>
+              <p>À utiliser si les lignes de la plaque ne sont pas reconnues ou si les codes sont relevés séparément. Ne renseignez que les codes réellement lus.</p>
+              <div class="serial-grid">
+                <div class="serial-field">
+                  <label for="paintInput">Code peinture</label>
+                  <input id="paintInput" type="text" maxlength="8" autocomplete="off" spellcheck="false" placeholder="Ex. : 235" aria-describedby="paintHelp">
+                  <p id="paintHelp">Code Opel à trois chiffres de préférence. Les codes à deux lettres peuvent avoir plusieurs sens selon le marché et le millésime.</p>
+                </div>
+                <div class="serial-field">
+                  <label for="trimInput">Code sellerie</label>
+                  <input id="trimInput" type="text" maxlength="8" autocomplete="off" spellcheck="false" placeholder="Ex. : 751" aria-describedby="trimHelp">
+                  <p id="trimHelp">Code à trois chiffres de la garniture intérieure. Le code sellerie 451 signifie noir ; le code peinture 451 signifie blanc brillant.</p>
+                </div>
+              </div>
+            </details>
+            <div class="serial-actions">
+              <button id="analyseButton" class="primary-button" type="submit">Analyser les inscriptions</button>
+              <button class="secondary-button" type="reset">Effacer les saisies et le résultat</button>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+      <section id="serialResults" class="panel serial-panel hidden" aria-labelledby="resultsTitle" tabindex="-1">
+        <div class="section-heading"><h2 id="resultsTitle">Caractéristiques et vérifications</h2><p id="resultSummary" class="summary-badge" role="status"></p></div>
+        <p class="result-legend">Chaque information indique sa portée : code documenté, référence spécialiste, estimation, inscription recopiée, contradiction ou donnée non déductible.</p>
+        <div id="serialWarnings" class="serial-warnings hidden"></div>
+        <div id="resultGroups"></div>
+        <div class="serial-sources"><h3>Sources utilisées</h3><ul id="usedSources"></ul></div>
+      </section>
+      <section class="panel serial-panel" aria-labelledby="limitsTitle">
+        <h2 id="limitsTitle">Bien lire le résultat</h2>
+        <p>Un préfixe compatible ne prouve ni l’authenticité du véhicule ni son état d’origine. Le type 79 seul ne suffit pas à identifier une GT/J. Les versions modernes à VIN de dix-sept caractères sont hors périmètre.</p>
+        <p>La date de fabrication exacte, les options et l’association d’origine du moteur au châssis nécessitent des documents ou une vérification d’archives. Les évolutions des organes ne permettent pas d’attribuer une « phase 1 » ou « phase 2 » globale à partir d’un seul numéro.</p>
+        <p><a href="https://www.opel-club-betreuung.de/clubeintrag/" target="_blank" rel="noopener noreferrer">Opel Classic : renseignements et certificats sur dossier</a> (selon les archives disponibles, prestation distincte pouvant être payante). Aucune demande n’est envoyée par ce formulaire.</p>
+        <details class="serial-extra"><summary>Références et périmètre du décodage</summary><p id="referenceScope"></p><ul id="allSources" class="reference-sources"></ul></details>
+      </section>
+      <footer class="panel app-footer portal-footer" aria-label="Informations sur le portail">
+      <div class="footer-badges" aria-label="Technologies utilisées dans le bundle">
+        <div class="footer-badge-line">
+          <img alt="Python 3.11+" src="/static/common/badges/python-3-11.svg" width="93" height="20" loading="lazy" decoding="async">
+          <img alt="JavaScript" src="/static/common/badges/javascript.svg" width="73" height="20" loading="lazy" decoding="async">
+          <img alt="HTML5" src="/static/common/badges/html5.svg" width="56" height="20" loading="lazy" decoding="async">
+          <img alt="CSS" src="/static/common/badges/css.svg" width="40" height="20" loading="lazy" decoding="async">
+          <img alt="Bash" src="/static/common/badges/bash.svg" width="45" height="20" loading="lazy" decoding="async">
+          <img alt="SQL" src="/static/common/badges/sql.svg" width="40" height="20" loading="lazy" decoding="async">
+          <img alt="JSON" src="/static/common/badges/json.svg" width="45" height="20" loading="lazy" decoding="async">
+          <img alt="YAML" src="/static/common/badges/yaml.svg" width="47" height="20" loading="lazy" decoding="async">
+          <img alt="FastAPI" src="/static/common/badges/fastapi.svg" width="58" height="20" loading="lazy" decoding="async">
+          <img alt="Starlette" src="/static/common/badges/starlette.svg" width="66" height="20" loading="lazy" decoding="async">
+          <img alt="Uvicorn" src="/static/common/badges/uvicorn.svg" width="60" height="20" loading="lazy" decoding="async">
+          <img alt="Pydantic" src="/static/common/badges/pydantic.svg" width="65" height="20" loading="lazy" decoding="async">
+          <img alt="HTTPX" src="/static/common/badges/httpx.svg" width="54" height="20" loading="lazy" decoding="async">
+          <img alt="Requests" src="/static/common/badges/requests.svg" width="68" height="20" loading="lazy" decoding="async">
+          <img alt="urllib3" src="/static/common/badges/urllib3.svg" width="53" height="20" loading="lazy" decoding="async">
+          <img alt="Beautiful Soup 4" src="/static/common/badges/beautiful-soup-4.svg" width="109" height="20" loading="lazy" decoding="async">
+          <img alt="Scrapling" src="/static/common/badges/scrapling.svg" width="72" height="20" loading="lazy" decoding="async">
+          <img alt="curl-cffi" src="/static/common/badges/curl-cffi.svg" width="59" height="20" loading="lazy" decoding="async">
+          <img alt="Argon2-cffi" src="/static/common/badges/argon2-cffi.svg" width="78" height="20" loading="lazy" decoding="async">
+          <img alt="Leaflet" src="/static/common/badges/leaflet.svg" width="87" height="20" loading="lazy" decoding="async">
+          <img alt="OpenStreetMap" src="/static/common/badges/openstreetmap.svg" width="104" height="20" loading="lazy" decoding="async">
+          <img alt="SQLite FTS5" src="/static/common/badges/sqlite-fts5.svg" width="84" height="20" loading="lazy" decoding="async">
+          <img alt="Tesseract OCR" src="/static/common/badges/tesseract-ocr.svg" width="97" height="20" loading="lazy" decoding="async">
+          <img alt="pytesseract" src="/static/common/badges/pytesseract.svg" width="82" height="20" loading="lazy" decoding="async">
+          <img alt="PyMuPDF" src="/static/common/badges/pymupdf.svg" width="69" height="20" loading="lazy" decoding="async">
+          <img alt="PDF.js" src="/static/common/badges/pdf-js.svg" width="95" height="20" loading="lazy" decoding="async">
+          <img alt="OpenCV" src="/static/common/badges/opencv.svg" width="63" height="20" loading="lazy" decoding="async">
+          <img alt="NumPy" src="/static/common/badges/numpy.svg" width="57" height="20" loading="lazy" decoding="async">
+          <img alt="Pillow" src="/static/common/badges/pillow.svg" width="49" height="20" loading="lazy" decoding="async">
+          <img alt="Linux" src="/static/common/badges/linux.svg" width="48" height="20" loading="lazy" decoding="async">
+          <img alt="Debian" src="/static/common/badges/debian.svg" width="57" height="20" loading="lazy" decoding="async">
+          <img alt="Ubuntu" src="/static/common/badges/ubuntu.svg" width="58" height="20" loading="lazy" decoding="async">
+          <img alt="Raspberry Pi OS" src="/static/common/badges/raspberry-pi-os.svg" width="106" height="20" loading="lazy" decoding="async">
+          <img alt="systemd" src="/static/common/badges/systemd.svg" width="65" height="20" loading="lazy" decoding="async">
+          <img alt="Cloudflare Tunnel" src="/static/common/badges/cloudflare-tunnel.svg" width="113" height="20" loading="lazy" decoding="async">
+          <img alt="ntfy" src="/static/common/badges/ntfy.svg" width="39" height="20" loading="lazy" decoding="async">
+          <img alt="pip" src="/static/common/badges/pip.svg" width="35" height="20" loading="lazy" decoding="async">
+          <img alt="venv" src="/static/common/badges/venv.svg" width="45" height="20" loading="lazy" decoding="async">
+          <img alt="Git" src="/static/common/badges/git.svg" width="34" height="20" loading="lazy" decoding="async">
+          <img alt="GitHub Actions" src="/static/common/badges/github-actions.svg" width="100" height="20" loading="lazy" decoding="async">
+          <img alt="Dependabot" src="/static/common/badges/dependabot.svg" width="86" height="20" loading="lazy" decoding="async">
+          <img alt="Node.js" src="/static/common/badges/node-js.svg" width="59" height="20" loading="lazy" decoding="async">
+          <img alt="pytest" src="/static/common/badges/pytest.svg" width="53" height="20" loading="lazy" decoding="async">
+          <img alt="pytest-asyncio" src="/static/common/badges/pytest-asyncio.svg" width="98" height="20" loading="lazy" decoding="async">
+          <img alt="Ruff" src="/static/common/badges/ruff.svg" width="40" height="20" loading="lazy" decoding="async">
+          <img alt="ShellCheck" src="/static/common/badges/shellcheck.svg" width="79" height="20" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <hr class="footer-separator">
+      <div class="footer-release">
+        <span data-bundle-version>Version 1.1.45</span>
+        <a class="github-link" href="https://github.com/nlerme/portail-entraide-opelgt" target="_blank" rel="noopener noreferrer"><img src="/static/common/github.svg" alt="" aria-hidden="true" width="18" height="18">Code source sur GitHub</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Auteur : Nicolas Lermé — Copyright 2026</p>
+        <p class="made-with-love">Fait avec amour <span role="img" aria-label="cœur">❤️</span></p>
+      </div>
+    </footer>
+    </main>
+  </div>
+
+  <script src="/static/common/portal_ui.js?v=1.1.45"></script>
+  <script src="/static/common/session_timer.js?v=1.1.45"></script>
+  <script src="/static/series/decoder.js?v=1.1.45"></script>
+  <script src="/static/series/app.js?v=1.1.45"></script>
+</body>
+</html>

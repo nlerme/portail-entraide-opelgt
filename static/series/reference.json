@@ -1,0 +1,410 @@
+{
+  "bundle_version": "1.1.45",
+  "reviewed_on": "2026-12-27",
+  "scope": "Opel GT d’époque, 1968–1973. Décodage de codes déclarés, sans accès à un registre de fabrication et sans certification d’authenticité.",
+  "sources": {
+    "ogts": {
+      "title": "Opel GT Source — Model Identification",
+      "url": "https://www.opelgtsource.com/system/notes/files/000/000/007/original/07OpelGTModelIdentification.pdf?1540358819=",
+      "kind": "Référence spécialiste",
+      "scope": "Types, moteurs et seuils indicatifs de millésime (surtout marché américain)."
+    },
+    "manual1973": {
+      "title": "Buick / Opel — Manuel d’atelier 1973, section 0A",
+      "url": "https://device.report/m/559cbd757bd9621d8bb196be5e654ef5ecc336c167bf7eaac84c2194be6b2971.pdf",
+      "kind": "Document constructeur reproduit",
+      "scope": "Identification, plaque constructeur et marquage moteur 1.9 US."
+    },
+    "opelparts": {
+      "title": "Opel — Catalogue de pièces, groupe 15 (1969)",
+      "url": "https://www.opel-gt-club.ch/media/files/Hauptgruppe_15.pdf",
+      "kind": "Document constructeur",
+      "scope": "Codes peinture / garniture des GT-A et GT-A-L ; seuil de modèle 1970 différent de la table américaine."
+    },
+    "paints": {
+      "title": "Suselbeek Opel GT Parts — Color Picker",
+      "url": "https://www.opelgtparts.com/opel-gt-komplettfahrzeuge-complete-cars/opel-gt-color-picker.html",
+      "kind": "Référence spécialiste",
+      "scope": "Noms des vingt codes de peinture Opel GT à trois chiffres."
+    },
+    "ogtspaint": {
+      "title": "Opel GT Source — Paint Project Notes",
+      "url": "https://opelgtsource.com/system/notes/files/000/000/008/original/08OpelGTPaintProjectNotes.pdf?1540358881=",
+      "kind": "Référence spécialiste",
+      "scope": "Codes peinture à deux lettres : correspondances variables selon marché et année."
+    },
+    "trimresearch": {
+      "title": "Opel GT Forum — Recherche de zumüde sur les codes de sellerie",
+      "url": "https://gtforum.de/index.php?topic=33757.0",
+      "kind": "Recherche de propriétaire spécialiste",
+      "scope": "Treize codes de sellerie ; limites et incertitudes de millésime explicitement signalées par l’auteur. Ce tableau ne certifie pas l’authenticité d’une sellerie."
+    },
+    "fia1900": {
+      "title": "FIA — Homologation Opel GT 1900, n° 3012 et variante GT/J",
+      "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1589590801/homologation_form_number_3012_group_3.pdf",
+      "kind": "Document d’homologation",
+      "scope": "Famille 1900, cylindrée et variante GT/J type 79."
+    },
+    "fia1100": {
+      "title": "FIA — Opel GT-A / GT 1100, homologation n° 615",
+      "url": "https://historicdb.fia.com/car/opel-gt-gt-1100",
+      "kind": "Document d’homologation",
+      "scope": "GT 1100 : 1 078 cm³, quatre cylindres."
+    },
+    "archives": {
+      "title": "Opel Classic — Documents et certificat véhicule",
+      "url": "https://www.opel-club-betreuung.de/clubeintrag/",
+      "kind": "Service officiel Opel",
+      "scope": "Confirmation sur dossier, selon disponibilité : dates, moteur, peinture, sellerie et livraison. Démarche distincte, potentiellement payante ; aucune demande envoyée par le portail."
+    }
+  },
+  "models": {
+    "93": {
+      "name": "Opel GT 1100 — type GT-A",
+      "family": "1100",
+      "engine": "1 078 cm³ — famille 11SR",
+      "market": "Non déductible de ce seul préfixe.",
+      "sources": [
+        "ogts",
+        "fia1100"
+      ]
+    },
+    "94": {
+      "name": "Opel GT 1900 — type GT-A-L",
+      "family": "1900",
+      "engine": "1 897 cm³ — famille 19S",
+      "market": "Non déductible de ce seul préfixe.",
+      "sources": [
+        "ogts",
+        "fia1900"
+      ]
+    },
+    "77": {
+      "name": "Opel GT 1900 — type 77",
+      "family": "1900",
+      "engine": "1 897 cm³ — famille 1900",
+      "market": "Série destinée au marché américain ; ne donne pas le pays de circulation actuel.",
+      "sources": [
+        "ogts",
+        "manual1973"
+      ]
+    },
+    "79": {
+      "name": "Opel GT 1900 — type européen 79 (GT/AL ou GT/J)",
+      "family": "1900",
+      "engine": "1 897 cm³ — famille 19S",
+      "market": "Série européenne ; le pays de première livraison reste à confirmer.",
+      "sources": [
+        "trimresearch",
+        "fia1900"
+      ]
+    },
+    "us1973": {
+      "name": "Opel GT 1900 — identification américaine 1973",
+      "family": "1900",
+      "engine": "1 897 cm³ — famille 1900",
+      "market": "Format américain 1973 ; aucune usine ni date précise attribuée par ce seul décodage.",
+      "sources": [
+        "ogts",
+        "manual1973"
+      ]
+    }
+  },
+  "engines": {
+    "11SR": {
+      "name": "11SR — essence",
+      "family": "1100",
+      "capacity": "1 078 cm³",
+      "layout": "4 cylindres en ligne, soupapes en tête (OHV).",
+      "sources": [
+        "ogts",
+        "fia1100"
+      ]
+    },
+    "19S": {
+      "name": "19S — essence",
+      "family": "1900",
+      "capacity": "1 897 cm³",
+      "layout": "4 cylindres en ligne, arbre à cames dans la culasse (CIH). La puissance varie selon la version et le marché.",
+      "sources": [
+        "ogts",
+        "fia1900"
+      ]
+    },
+    "19US": {
+      "name": "19US / 1.9 US — configuration antipollution américaine",
+      "family": "1900",
+      "capacity": "1 897 cm³",
+      "layout": "4 cylindres en ligne, arbre à cames dans la culasse (CIH).",
+      "sources": [
+        "manual1973"
+      ]
+    }
+  },
+  "paint": {
+    "135": {
+      "name": "Argent (Silber)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "230": {
+      "name": "Bleu argent (Silberblau)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "235": {
+      "name": "Bleu Monza (Monzablau)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "236": {
+      "name": "Bleu Le Mans (Le Mans Blau)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "303": {
+      "name": "Vert citron (Limonengrün)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    },
+    "304": {
+      "name": "Vert Pampas (Pampasgrün)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    },
+    "336": {
+      "name": "Vert britannique (Britischgrün)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "402": {
+      "name": "Or Sahara (Saharagold)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    },
+    "404": {
+      "name": "Or (Gold)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "406": {
+      "name": "Chartreuse",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "407": {
+      "name": "Jaune chrome (Chromgelb)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    },
+    "411": {
+      "name": "Ocre (Ocker)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    },
+    "416": {
+      "name": "Blanc arctique (Arktisweiß)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    },
+    "446": {
+      "name": "Jaune citron (Citrusgelb)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "447": {
+      "name": "Or (Gold)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    },
+    "451": {
+      "name": "Blanc brillant (Brillantweiß)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "508": {
+      "name": "Rouge cardinal (Kardinalrot)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "513": {
+      "name": "Orange",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "520": {
+      "name": "Rouge rallye (Rallyerot)",
+      "status": "specialist",
+      "sources": [
+        "paints",
+        "opelparts"
+      ]
+    },
+    "529": {
+      "name": "Rouge brique (Ziegelrot)",
+      "status": "specialist",
+      "sources": [
+        "paints"
+      ]
+    }
+  },
+  "trim": {
+    "451": {
+      "name": "Noir, similicuir lisse (GT-A 1100 / GT/J)",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "751": {
+      "name": "Noir, similicuir à motif perforé",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "741": {
+      "name": "Rouge, similicuir à motif perforé",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "711": {
+      "name": "Bleu, similicuir à motif perforé",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "701": {
+      "name": "Beige foncé / brun",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "721": {
+      "name": "Buckskin, blanc cassé / gris clair",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "702": {
+      "name": "Beige clair",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "351": {
+      "name": "Noir, velours côtelé (Cord)",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "352": {
+      "name": "Noir, velours",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "341": {
+      "name": "Rouge, velours côtelé (Cord)",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "342": {
+      "name": "Rouge, velours",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "311": {
+      "name": "Bleu, velours côtelé (Cord)",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    },
+    "312": {
+      "name": "Bleu, velours",
+      "status": "specialist",
+      "sources": [
+        "trimresearch"
+      ]
+    }
+  },
+  "legacy_paint": {
+    "CC": "blanc brillant 451, blanc arctique 416 ou jaune citron 446 selon marché / année",
+    "DD": "or 447 / 404 / 402 ou bleu Monza 235 selon marché / année",
+    "HH": "bleu Monza 235 ou vert 304 / 303 selon marché / année",
+    "RR": "rouge cardinal 508 ou blanc 451 / 416 selon marché / année",
+    "UU": "argent 135",
+    "BB": "orange 513",
+    "SS": "jaune chrome 407 ou ocre 411",
+    "TT": "jaune chrome 407",
+    "YY": "jaune citron 446 ou bleu argent 230",
+    "PP": "argent 135 ou vert 304 / 303",
+    "QQ": "ocre 411",
+    "WW": "orange 513 ou rouge brique 529",
+    "XX": "rouge brique 529",
+    "ZZ": "chartreuse 406",
+    "14": "bleu Le Mans 236",
+    "15": "vert britannique 336",
+    "16": "chartreuse 406"
+  }
+}
